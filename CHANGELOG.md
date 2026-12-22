@@ -7,6 +7,20 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.8.1] - 2026-12-22
+
+### Changed
+
+- Updated the development dependencies, including `vite`, `vitest`, `eslint`, `typescript` and `vue`. The `vue` peer dependency range is still `^3.5.0`.
+
+### Security
+
+These fixes affect development tooling only. None of these packages is a dependency of the published library.
+
+- `cross-spawn` overrides to `^6.0.8` and `^7.1.1` ([GHSA-ghv9-86vm-4v8m](https://github.com/advisories/GHSA-ghv9-86vm-4v8m), [GHSA-m6qr-m48x-3xhh](https://github.com/advisories/GHSA-m6qr-m48x-3xhh), [GHSA-w3gc-668g-rf8f](https://github.com/advisories/GHSA-w3gc-668g-rf8f)).
+- `glob` override to `^14.0.6` ([GHSA-qxr8-q827-836c](https://github.com/advisories/GHSA-qxr8-q827-836c), [GHSA-c6wh-w8c3-cv3g](https://github.com/advisories/GHSA-c6wh-w8c3-cv3g)).
+- `minimatch` override to `^11.0.10` ([GHSA-3924-r96c-gp9w](https://github.com/advisories/GHSA-3924-r96c-gp9w)).
+
 ## [1.8.0] - 2026-11-03
 
 ### Added
@@ -238,7 +252,8 @@ Dependency cleanup.
 
 Initial release: stepper with `primaryColor1` / `primaryColor2` props, SVG check mark, and styles injected by JS.
 
-[Unreleased]: https://github.com/Laximas/vue3-steppy/compare/1.8.0...HEAD
+[Unreleased]: https://github.com/Laximas/vue3-steppy/compare/1.8.1...HEAD
+[1.8.1]: https://github.com/Laximas/vue3-steppy/compare/1.8.0...1.8.1
 [1.8.0]: https://github.com/Laximas/vue3-steppy/compare/1.7.1...1.8.0
 [1.7.1]: https://github.com/Laximas/vue3-steppy/compare/1.7.0...1.7.1
 [1.7.0]: https://github.com/Laximas/vue3-steppy/compare/1.6.3...1.7.0
